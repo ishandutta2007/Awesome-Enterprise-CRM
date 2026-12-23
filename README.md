@@ -44,65 +44,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Siebel CRM & Oracle CX Sales](https://oracle.com)**  
-
-  Mission-critical enterprise CRM suite trusted by global telecom, banking, and public-sector organizations for complex B2B/B2C order management, high-volume contact centers, and deep industry workflows.
-
-
-
-- **[Salesforce Sales Cloud & Service Cloud](https://salesforce.com)**  
-
-  World's leading cloud CRM platform offering customizable objects, Apex automation, Einstein/Agentforce AI, CPQ, AppExchange ecosystem, and enterprise territory management.
-
-
-
-- **[Microsoft Dynamics 365 Sales & Customer Service](https://microsoft.com)**  
-
-  Enterprise CRM suite tightly integrated with Microsoft 365, Teams, Power Platform, and Copilot AI for relationship intelligence, forecasting, and omnichannel service.
-
-
-
-- **[SAP Sales Cloud (SAP CX)](https://sap.com)**  
-
-  Enterprise revenue and sales automation platform natively connected to SAP S/4HANA ERP for real-time pricing, inventory visibility, guided selling, and quote-to-cash execution.
-
-
-
-- **[HubSpot Enterprise (CRM Suite)](https://hubspot.com)**  
-
-  Unified customer platform combining Sales Hub, Marketing Hub, and Service Hub with custom objects, hierarchical teams, predictive lead scoring, and automated workflows.
-
-
-
-- **[Pega CRM](https://pega.com)**  
-
-  Low-code, AI-powered enterprise CRM and decisioning platform engineered for real-time next-best-action customer engagement, case management, and complex regulatory workflows.
-
-
-
-- **[SugarCRM](https://sugarcrm.com)**  
-
-  Customizable enterprise CRM platform offering automated sales forecasting, customer journey mapping, marketing automation, and flexible cloud or on-premises deployment.
-
-
-
-- **[Zoho CRM Enterprise](https://zoho.com)**  
-
-  Comprehensive omnichannel CRM platform featuring Zia AI predictions, Canvas no-code UI studio, territory management, CPQ, and deep integration across the Zoho business suite.
-
-
-
-- **[Creatio CRM](https://creatio.com)**  
-
-  Composable no-code platform and CRM suite uniting Sales, Marketing, and Service automation with visual BPMN process orchestration.
-
-
-
-- **[Zendesk Sell & Zendesk Suite](https://zendesk.com)**  
-
-  Sales and customer service CRM platform focused on pipeline visibility, automated outreach sequences, call/email tracking, and seamless sales-to-support handoffs.
+| Product | Description | Starting Tier Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Oracle Siebel CRM & Oracle CX Sales](https://oracle.com)** | Mission-critical enterprise CRM suite trusted by global telecom, banking, and public-sector organizations for complex B2B/B2C order management, high-volume contact centers, and deep industry workflows. | **$65/user/month** (Professional Edition est.); **$150/user/month** (Fusion Sales Enterprise, 10-user min) | **No free-forever plan**; no self-service trial—custom PoC/sandbox evaluation via Oracle sales or partners. |
+| **[Salesforce Sales Cloud & Service Cloud](https://salesforce.com)** | World's leading cloud CRM platform offering customizable objects, Apex automation, Einstein/Agentforce AI, CPQ, AppExchange ecosystem, and enterprise territory management. | **$25/user/month** (Starter Suite) | **30-day free trial** (no credit card required; full Starter/Pro suite evaluation). |
+| **[Microsoft Dynamics 365 Sales & Customer Service](https://microsoft.com)** | Enterprise CRM suite tightly integrated with Microsoft 365, Teams, Power Platform, and Copilot AI for relationship intelligence, forecasting, and omnichannel service. | **$65/user/month** (Sales Professional, billed annually) | **30-day free trial** (no credit card required). |
+| **[SAP Sales Cloud (SAP CX)](https://sap.com)** | Enterprise revenue and sales automation platform natively connected to SAP S/4HANA ERP for real-time pricing, inventory visibility, guided selling, and quote-to-cash execution. | **$134–$136/user/month** (Sales Cloud V2 list price, annual contract) | **30-day basic free trial** (shared tenant with sample data; excludes admin customization & integrations). |
+| **[HubSpot Enterprise (CRM Suite)](https://hubspot.com)** | Unified customer platform combining Sales Hub, Marketing Hub, and Service Hub with custom objects, hierarchical teams, predictive lead scoring, and automated workflows. | **$20/seat/month** (Starter tier) | **Free-forever plan**: up to **2 users**, **1,000 contacts**, **1 deal pipeline**, **2,000 marketing emails/month**, **10 custom properties**, HubSpot branding. |
+| **[Pega CRM](https://pega.com)** | Low-code, AI-powered enterprise CRM and decisioning platform engineered for real-time next-best-action customer engagement, case management, and complex regulatory workflows. | **$97–$260+/user/month** (historical baseline for entry modules; enterprise quote-based) | **No free-forever CRM plan**; **Pega Community Edition** & **Pega Blueprint** available free for developer/architecture evaluation; sales-assisted PoC trials. |
+| **[SugarCRM](https://sugarcrm.com)** | Customizable enterprise CRM platform offering automated sales forecasting, customer journey mapping, marketing automation, and flexible cloud or on-premises deployment. | **$19/user/month** (Sell Essentials); **$59–$68+/user/month** (Standard, 15-user min, billed annually) | **No free-forever plan**; **7-day limited trial** via sales evaluation or scheduled live demo. |
+| **[Zoho CRM Enterprise](https://zoho.com)** | Comprehensive omnichannel CRM platform featuring Zia AI predictions, Canvas no-code UI studio, territory management, CPQ, and deep integration across the Zoho business suite. | **$14/user/month** (Standard, billed annually); Enterprise at **$40/user/month** | **Free-forever plan**: up to **3 users**, **5,000 records**, **1 GB storage**, standard reports only, no workflow automation. |
+| **[Creatio CRM](https://creatio.com)** | Composable no-code platform and CRM suite uniting Sales, Marketing, and Service automation with visual BPMN process orchestration. | **$40/user/month** (Growth base) + **$15/user/month** per CRM module (e.g., **$55/user/month** for Growth + Sales) | **No free-forever plan**; no self-service trial—custom demo or PoC evaluation via sales team. |
+| **[Zendesk Sell & Zendesk Suite](https://zendesk.com)** | Sales and customer service CRM platform focused on pipeline visibility, automated outreach sequences, call/email tracking, and seamless sales-to-support handoffs. | **$19/user/month** (Sell Team / Support Team, billed annually); **$55/agent/month** (Suite Team) | **14-day free trial** (includes access to Professional-tier features; no permanent free tier). |
 
 
 
