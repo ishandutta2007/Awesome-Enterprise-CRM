@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Awesome Enterprise CRM Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#132238" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Dynamic Glowing Orbs (Background) -->
+  <circle cx="920" cy="90" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="920;960;920" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="90;120;90" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="240" cy="260" r="160" fill="url(#orb2)">
+    <animate attributeName="cx" values="240;280;240" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="260;230;260" dur="10s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Dynamic CRM Pipeline Flow (Right Side, Low Opacity Background) -->
+  <g opacity="0.45" stroke="#38bdf8" stroke-width="1.5" fill="none">
+    <path d="M 760 160 C 830 160, 830 95, 900 95" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="2s" repeatCount="indefinite" />
+    </path>
+    <path d="M 760 160 C 830 160, 830 225, 900 225" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="2s" repeatCount="indefinite" />
+    </path>
+    <path d="M 980 95 C 1030 95, 1030 160, 1080 160" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="2s" repeatCount="indefinite" />
+    </path>
+    <path d="M 980 225 C 1030 225, 1030 160, 1080 160" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="2s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Nodes -->
+    <rect x="690" y="140" width="70" height="40" rx="8" fill="#1e293b" stroke="#38bdf8" />
+    <text x="725" y="165" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" text-anchor="middle" stroke="none">Leads</text>
+
+    <rect x="900" y="75" width="80" height="40" rx="8" fill="#1e293b" stroke="#818cf8" />
+    <text x="940" y="100" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" text-anchor="middle" stroke="none">Pipeline</text>
+
+    <rect x="900" y="205" width="80" height="40" rx="8" fill="#1e293b" stroke="#c084fc" />
+    <text x="940" y="230" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" text-anchor="middle" stroke="none">Service</text>
+
+    <rect x="1080" y="140" width="80" height="40" rx="8" fill="#1e293b" stroke="#34d399" />
+    <text x="1120" y="165" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" text-anchor="middle" stroke="none">RevOps</text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, never obscured) -->
+  <g>
+    <rect x="56" y="64" width="168" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+    <text x="140" y="82" fill="#38bdf8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">CURATED DIRECTORY</text>
+
+    <text x="56" y="148" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.5">
+      Awesome Enterprise CRM
+    </text>
+
+    <rect x="56" y="166" width="120" height="4" rx="2" fill="url(#accentGrad)" />
+
+    <text x="56" y="206" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="400">
+      Enterprise SaaS Platforms, Open-Source CRM Projects &amp; RevOps Ecosystem
+    </text>
+
+    <text x="56" y="246" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13">
+      Sales Pipeline Automation  •  CPQ  •  Omnichannel Service  •  Self-Hosted CRM
+    </text>
+  </g>
+</svg>
