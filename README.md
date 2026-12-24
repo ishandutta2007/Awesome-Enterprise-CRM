@@ -64,60 +64,60 @@ Whether you are an enterprise architect evaluating **Salesforce, Microsoft Dynam
 
 ## 🛠️ Open-Source CRM & RevOps GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="GitHub stars" /></a>  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="GitHub_Stars" /></a>  
   Self-hostable workflow automation platform connecting open-source CRMs with enrichment APIs, Slack alerts, email sequences, and AI lead-qualification agents.
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** <a href="https://github.com/nocodb/nocodb/stargazers"><img src="https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white" alt="GitHub stars" /></a>  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** <a href="https://github.com/nocodb/nocodb/stargazers"><img src="https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source Airtable alternative that transforms PostgreSQL or MySQL into a collaborative spreadsheet-database ideal for building custom lightweight CRMs, Kanban boards, and intake forms.
 
-- **[Twenty (`twentyhq/twenty`)](https://github.com/twentyhq/twenty)** <a href="https://github.com/twentyhq/twenty/stargazers"><img src="https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Twenty (`twentyhq/twenty`)](https://github.com/twentyhq/twenty)** <a href="https://github.com/twentyhq/twenty/stargazers"><img src="https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white" alt="GitHub_Stars" /></a>  
   Flagship modern, open-source Salesforce and HubSpot alternative built with TypeScript, React, NestJS, and PostgreSQL featuring a Notion-like UI, custom objects/fields, Kanban pipelines, and GraphQL/REST APIs.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub_Stars" /></a>  
   Comprehensive open-source business suite offering a visual Kanban CRM pipeline, automated lead scoring, VoIP/email gateways, quotations, and native integration with Accounting and Inventory.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub stars" /></a>  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub_Stars" /></a>  
   Full-featured open-source ERP and CRM platform managing leads, opportunities, multi-currency quotations, sales orders, customer portals, and territory-based sales targets.
 
-- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com/chatwoot/chatwoot)** <a href="https://github.com/chatwoot/chatwoot/stargazers"><img src="https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com/chatwoot/chatwoot)** <a href="https://github.com/chatwoot/chatwoot/stargazers"><img src="https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white" alt="GitHub_Stars" /></a>  
   Modern open-source omnichannel customer support and live-chat platform positioned as a self-hosted alternative to Intercom and Zendesk.
 
-- **[Monica (`monicahq/monica`)](https://github.com/monicahq/monica)** <a href="https://github.com/monicahq/monica/stargazers"><img src="https://img.shields.io/github/stars/monicahq/monica?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Monica (`monicahq/monica`)](https://github.com/monicahq/monica)** <a href="https://github.com/monicahq/monica/stargazers"><img src="https://img.shields.io/github/stars/monicahq/monica?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source personal and relationship CRM to organize interactions, reminders, notes, and contact histories.
 
-- **[Krayin CRM (`krayin/laravel-crm`)](https://github.com/krayin/laravel-crm)** <a href="https://github.com/krayin/laravel-crm/stargazers"><img src="https://img.shields.io/github/stars/krayin/laravel-crm?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Krayin CRM (`krayin/laravel-crm`)](https://github.com/krayin/laravel-crm)** <a href="https://github.com/krayin/laravel-crm/stargazers"><img src="https://img.shields.io/github/stars/krayin/laravel-crm?style=social&color=white" alt="GitHub_Stars" /></a>  
   Modern open-source CRM built on Laravel and Vue.js featuring lead pipelines, email integration, activity tracking, and customizable workflows.
 
-- **[Mautic (`mautic/mautic`)](https://github.com/mautic/mautic)** <a href="https://github.com/mautic/mautic/stargazers"><img src="https://img.shields.io/github/stars/mautic/mautic?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Mautic (`mautic/mautic`)](https://github.com/mautic/mautic)** <a href="https://github.com/mautic/mautic/stargazers"><img src="https://img.shields.io/github/stars/mautic/mautic?style=social&color=white" alt="GitHub_Stars" /></a>  
   Leading open-source marketing automation platform for lead nurturing, email campaigns, landing pages, and CRM contact scoring.
 
-- **[Baserow (`bram2w/baserow`)](https://github.com/bram2w/baserow)** <a href="https://github.com/bram2w/baserow/stargazers"><img src="https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Baserow (`bram2w/baserow`)](https://github.com/bram2w/baserow)** <a href="https://github.com/bram2w/baserow/stargazers"><img src="https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source no-code database and application builder empowering RevOps teams to construct custom deal trackers, customer directories, and automated webhook pipelines.
 
-- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** <a href="https://github.com/zammad/zammad/stargazers"><img src="https://img.shields.io/github/stars/zammad/zammad?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** <a href="https://github.com/zammad/zammad/stargazers"><img src="https://img.shields.io/github/stars/zammad/zammad?style=social&color=white" alt="GitHub_Stars" /></a>  
   Web-based open-source helpdesk and customer support ticketing system featuring full-text search, SLA escalation rules, customer organization profiles, and telephony integration.
 
-- **[SuiteCRM (`salesagility/SuiteCRM`)](https://github.com/salesagility/SuiteCRM)** <a href="https://github.com/salesagility/SuiteCRM/stargazers"><img src="https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white" alt="GitHub stars" /></a>  
+- **[SuiteCRM (`salesagility/SuiteCRM`)](https://github.com/salesagility/SuiteCRM)** <a href="https://github.com/salesagility/SuiteCRM/stargazers"><img src="https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white" alt="GitHub_Stars" /></a>  
   Enterprise-grade open-source CRM (originally forked from SugarCRM) offering full-featured lead/opportunity management, workflow automation, quotes/invoices, case tracking, and role-based access control.
 
-- **[Frappe CRM (`frappe/crm`)](https://github.com/frappe/crm)** <a href="https://github.com/frappe/crm/stargazers"><img src="https://img.shields.io/github/stars/frappe/crm?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Frappe CRM (`frappe/crm`)](https://github.com/frappe/crm)** <a href="https://github.com/frappe/crm/stargazers"><img src="https://img.shields.io/github/stars/frappe/crm?style=social&color=white" alt="GitHub_Stars" /></a>  
   Modern, sleek open-source CRM application built on the Frappe Framework with a fast Vue UI, deal pipelines, call logs, email integration, and automated assignment rules.
 
-- **[EspoCRM (`espocrm/espocrm`)](https://github.com/espocrm/espocrm)** <a href="https://github.com/espocrm/espocrm/stargazers"><img src="https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white" alt="GitHub stars" /></a>  
+- **[EspoCRM (`espocrm/espocrm`)](https://github.com/espocrm/espocrm)** <a href="https://github.com/espocrm/espocrm/stargazers"><img src="https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white" alt="GitHub_Stars" /></a>  
   Fast, lightweight, highly extensible open-source CRM platform built in PHP and Backbone/TypeScript featuring BPM workflow diagrams, email sync, calendar, VoIP integration, and custom entity builders.
 
-- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** <a href="https://github.com/frappe/helpdesk/stargazers"><img src="https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** <a href="https://github.com/frappe/helpdesk/stargazers"><img src="https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white" alt="GitHub_Stars" /></a>  
   Modern, fast open-source customer service ticketing system built with Vue and Frappe Framework offering SLA policies, knowledge base integration, and agent assignment rules.
 
-- **[Corteza (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** <a href="https://github.com/cortezaproject/corteza/stargazers"><img src="https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Corteza (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** <a href="https://github.com/cortezaproject/corteza/stargazers"><img src="https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white" alt="GitHub_Stars" /></a>  
   100% open-source, self-hosted low-code CRM and enterprise service platform built in Go and Vue.js as a scalable Salesforce alternative.
 
-- **[YetiForce CRM (`YetiForceCompany/YetiForceCRM`)](https://github.com/YetiForceCompany/YetiForceCRM)** <a href="https://github.com/YetiForceCompany/YetiForceCRM/stargazers"><img src="https://img.shields.io/github/stars/YetiForceCompany/YetiForceCRM?style=social&color=white" alt="GitHub stars" /></a>  
+- **[YetiForce CRM (`YetiForceCompany/YetiForceCRM`)](https://github.com/YetiForceCompany/YetiForceCRM)** <a href="https://github.com/YetiForceCompany/YetiForceCRM/stargazers"><img src="https://img.shields.io/github/stars/YetiForceCompany/YetiForceCRM?style=social&color=white" alt="GitHub_Stars" /></a>  
   Feature-rich open-source CRM system supporting complex organizational hierarchies, GDPR compliance tools, project management, and sales processes.
 
-- **[CiviCRM (`civicrm/civicrm-core`)](https://github.com/civicrm/civicrm-core)** <a href="https://github.com/civicrm/civicrm-core/stargazers"><img src="https://img.shields.io/github/stars/civicrm/civicrm-core?style=social&color=white" alt="GitHub stars" /></a>  
+- **[CiviCRM (`civicrm/civicrm-core`)](https://github.com/civicrm/civicrm-core)** <a href="https://github.com/civicrm/civicrm-core/stargazers"><img src="https://img.shields.io/github/stars/civicrm/civicrm-core?style=social&color=white" alt="GitHub_Stars" /></a>  
   Leading open-source Constituent Relationship Management system tailored for nonprofits, NGOs, advocacy groups, and membership associations.
 
 ---
@@ -143,3 +143,12 @@ If this curated directory helped you compare enterprise CRM platforms, discover 
 ## 🤝 How to Contribute
 
 Contributions are welcome! Open a Pull Request to add or update entries. Keep descriptions factual, include official links, and verify pricing or repository details.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-CRM&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-CRM_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-CRM_growth.svg">
+  </picture>
+</a>
